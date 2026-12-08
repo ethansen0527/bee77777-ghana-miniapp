@@ -191,6 +191,22 @@
     padding:11px 18px;border-radius:999px;opacity:0;transition:all .25s ease;z-index:50;pointer-events:none;max-width:92vw;text-align:center
   }
   .toast.show{transform:translate(-50%,0);opacity:1}
+
+    /* --- New-user journey (static view; live progress lives in the bot) --- */
+    .journey{margin-top:18px;background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+    .journey h2{margin:0 0 4px;font-size:19px}
+    .journey .j-sub{color:var(--hint);font-size:13px;line-height:1.5;margin:0 0 12px}
+    .journey h3{margin:16px 0 6px;font-size:16px}
+    .journey ul{margin:6px 0;padding:0;list-style:none}
+    .journey li{padding:7px 0;border-bottom:1px dashed var(--line);font-size:14px;line-height:1.5}
+    .journey li:last-child{border-bottom:0}
+    .journey .pts{font-weight:800;color:var(--accent);white-space:nowrap}
+    .journey .j-note{font-size:12px;color:var(--hint);line-height:1.55;margin:10px 0 0}
+    .journey .j-foot{font-size:12px;color:var(--hint);line-height:1.55;margin:14px 0 0;padding-top:10px;border-top:1px solid var(--line)}
+    .journey .j-cta{margin:12px 0 4px}
+    .journey a{color:var(--accent)}
+    .game-try{margin-top:12px}
+    .game-try .btn{padding:11px 14px;font-size:14px}
 </style>
 </head>
 <body>
@@ -209,7 +225,7 @@
       <span class="chip">🕗 Daily activities · 20:00 (Accra)</span>
       <span class="chip">💱 Currency: GHS</span>
     </div>
-    <div class="hero-note">Values <b>proposed, pending confirmation</b>: the Bot <b>@Bee77777GhanaBot</b>, the code <b>ghana_ads</b> and the daily send at <b>20:00 (Accra time)</b> are defined in the design, but the Bot still has to be created in BotFather. Ghana has <b>no Telegram channel and no WhatsApp channel yet</b>: both are pending creation.</div>
+    <div class="hero-note">The Bot <b>@Bee77777GhanaBot</b> and the official channel <b>@Bee77777Ghana</b> are live; the code is <b>ghana_ads</b> and the daily send is at <b>20:00 (Accra time)</b>.</div>
   </header>
 
   <!-- ATTRIBUTION -->
@@ -235,32 +251,105 @@
   <!-- CTAs -->
   <div class="cta-stack">
     <button class="btn btn-primary" id="playBtn" type="button">🎮 Play now</button>
-    <button class="btn btn-secondary" id="followBotBtn" type="button">📢 Follow the Bot</button>
-    <p class="cta-hint">Following the Bot is what puts you on its list: that is how you receive each day's activities at 20:00 (Accra time), even if you don't play today. There is no channel button yet — Ghana has no Telegram channel; it will be added once the channel is created.</p>
+    <div class="btn-row">
+      <button class="btn btn-secondary" id="followBotBtn" type="button">📢 Follow the Bot</button>
+      <button class="btn btn-ghost" id="channelBtn" type="button">📣 Join the channel</button>
+    </div>
+    <p class="cta-hint">Following the Bot puts you on its list: that is how you receive each day's activities at 20:00 (Accra time), even if you don't play today. The official channel @Bee77777Ghana publishes the day's activities too.</p>
   </div>
 
   <!-- GAMES -->
   <section aria-labelledby="gamesTitle">
     <div class="sec-head">
       <h2 id="gamesTitle">Top games in Ghana</h2>
-      <span>Pending confirmation</span>
+      <span>Confirmed by KOKO</span>
     </div>
 
     <article class="game">
       <div class="game-placeholder">
         <div class="big">🎰</div>
-        <strong>Top games — to be confirmed</strong>
-        <small>KOKO will confirm the top 3 games in Ghana. No verified in-game screenshot exists yet, so no game is shown here.</small>
+        <strong>Fortune Garuda 1000</strong>
+        <small>Confirmed top game in Ghana — in-game screenshot pending.</small>
       </div>
       <div class="game-body">
-        <h3>Top games in Ghana</h3>
-        <p>The most popular games for Ghana have <b>not been confirmed yet</b>. Once KOKO confirms the local top 3, this page will show them with their real in-game screenshots.</p>
-        <div class="pending-note">ℹ️ No game is named or pictured here on purpose: the <b>top 3 games, their providers and paytables</b> are still <b>pending confirmation</b>, and there is <b>no verified screenshot</b> for Ghana yet. Nothing here is AI-generated or invented — the games will be added only after confirmation.</div>
+        <h3>Fortune Garuda 1000</h3>
+        <p>One of Ghana's most-played games, confirmed by KOKO. Real in-game screenshot pending capture inside Bee77777.</p>
       </div>
     </article>
-    <p style="font-size:12px;color:var(--hint);margin:2px 2px 0;line-height:1.5">When the top games are confirmed, this page will show real screenshots taken inside the Bee77777 platform, cropped to hide balances and usernames.</p>
-  </section>
 
+    <article class="game">
+      <div class="game-placeholder">
+        <div class="big">🎲</div>
+        <strong>Gold Mine Express</strong>
+        <small>Confirmed top game in Ghana — in-game screenshot pending.</small>
+      </div>
+      <div class="game-body">
+        <h3>Gold Mine Express</h3>
+        <p>One of Ghana's most-played games, confirmed by KOKO. Real in-game screenshot pending capture inside Bee77777.</p>
+      </div>
+    </article>
+
+    <article class="game">
+      <div class="game-placeholder">
+        <div class="big">🃏</div>
+        <strong>Fortune Gems 2</strong>
+        <small>Confirmed top game in Ghana — in-game screenshot pending.</small>
+      </div>
+      <div class="game-body">
+        <h3>Fortune Gems 2</h3>
+        <p>One of Ghana's most-played games, confirmed by KOKO. Real in-game screenshot pending capture inside Bee77777.</p>
+      </div>
+    </article>
+    <p style="font-size:12px;color:var(--hint);margin:2px 2px 0;line-height:1.5">Real in-game screenshots will be added once captured inside the Bee77777 platform, cropped to hide balances and usernames.</p>
+  </section>
+  <!-- NEW-USER JOURNEY (static view; live progress lives in the bot) -->
+  <section class="journey" id="journey" aria-labelledby="journeyTitle">
+    <h2 id="journeyTitle">🎯 Newbie missions</h2>
+    <p class="j-sub">7 days · 5 chapters · 16 tasks — up to 250 points and 4 codes (2 standard + 2 premium)</p>
+    <p class="j-sub">This page is static and does not show your live progress: your progress, points and codes live in the Bot. Open the mission center in the Bot to see them and claim.</p>
+    <div class="j-cta"><a class="btn btn-primary" data-tg href="https://t.me/Bee77777GhanaBot?start=journey">🎯 Open the mission center in the Bot</a></div>
+    <div class="j-cta"><a class="btn btn-secondary" data-tg href="https://t.me/Bee77777GhanaBot?start=miniapp_visited">I've looked around — claim +5</a></div>
+    <h3>Ch. 1 · Start: meet the product · Subtotal: 65 pts</h3>
+    <ul>
+      <li>⬜ Join the official channel <span class="pts">+5</span></li>
+      <li>⬜ Add the bot and finish registration <span class="pts">+50</span><sup>1</sup></li>
+      <li>⬜ Open the Mini App and look around <span class="pts">+5</span></li>
+      <li>⬜ Read the rewards rules page <span class="pts">+5</span></li>
+    </ul>
+    <p class="j-note">Subtotal: 65 pts · 🎁 Ch. 1 chest: 1 standard code</p>
+    <h3>Ch. 2 · Trial: play free · Subtotal: 35 pts</h3>
+    <p class="j-note">Tap a game to try it. Opening it from here counts as your trial until the site is connected.</p>
+    <ul>
+      <li>⬜ Try <a data-tg href="https://t.me/Bee77777GhanaBot?start=play_fg2">Fortune Gems 2</a> <span class="pts">+10</span></li>
+      <li>⬜ Try 2 more hot games: <a data-tg href="https://t.me/Bee77777GhanaBot?start=play_garuda1000">Fortune Garuda 1000</a> · <a data-tg href="https://t.me/Bee77777GhanaBot?start=play_gold_mine">Gold Mine Express</a> <span class="pts">+20</span> <span class="j-note">(+10 per game)</span></li>
+      <li>⬜ Join one channel interaction <span class="pts">+5</span></li>
+    </ul>
+    <p class="j-note">Subtotal: 35 pts</p>
+    <h3>Ch. 3 · Habit: come back daily · Subtotal: 35 pts</h3>
+    <ul>
+      <li>⬜ Check in 3 days in a row <span class="pts">+20</span><sup>2</sup></li>
+      <li>⬜ Watch a live night <span class="pts">+10</span></li>
+      <li>⬜ Complete your first points redemption <span class="pts">1 standard code</span></li>
+      <li>⏳ Link the customer-service entry — ⏳ This market's customer-service entry is still pending confirmation.</li>
+    </ul>
+    <p class="j-note">Subtotal: 35 pts</p>
+    <h3>Ch. 4 · First deposit: the final chapter · Subtotal: 80 pts</h3>
+    <ul>
+      <li>⬜ Make your first deposit (lowest tier) — 20 GHS <span class="pts">1 premium code + 50 points</span></li>
+      <li>⬜ Play 1 game within 24h after deposit <span class="pts">+20</span></li>
+      <li>⬜ Learn the VIP system <span class="pts">+10</span></li>
+    </ul>
+    <p class="j-note">Subtotal: 80 pts</p>
+    <p class="j-note">⏳ Deposit missions wait for the deposit signal: the Bot cannot verify deposits yet.</p>
+    <h3>Ch. 5 · Hive resident · Subtotal: 35 pts</h3>
+    <ul>
+      <li>⬜ Invite 1 friend to finish Ch. 1 <span class="pts">+20</span></li>
+      <li>⬜ Appear once on the weekly leaderboard <span class="pts">+15</span><sup>3</sup></li>
+    </ul>
+    <p class="j-note">Subtotal: 35 pts · 🎁 Graduation gift: 1 premium code</p>
+    <p class="j-foot"><sup>1</sup> Task 1-2 pays +50 as the add-the-bot bonus: it is never paid twice.<br><sup>2</sup> Task 3-1 pays no extra points: its +20 are the daily check-in points (5+5+10).<br><sup>3</sup> Task 5-2 is worth +15 per the simulator, pending confirmation.<br>Codes are issued only inside the Bot. If no codes are in stock, your code stays pending and is issued as soon as there are codes.<br>Gross total: 250 points. After the Ch. 3 redemption (−50 points), net: 200 points.</p>
+    <p class="j-foot"><strong>18+ only. Play responsibly.</strong></p>
+  </section>
   <!-- HOW IT WORKS -->
   <section aria-labelledby="stepsTitle">
     <div class="sec-head">
@@ -278,8 +367,8 @@
       <div class="step">
         <div class="step-num">2</div>
         <div>
-          <h3>Join the official channel — coming soon</h3>
-          <p>Ghana has no Telegram channel yet. Once Ethan creates it, official news and Ghana activities will be published there, and the Bot will verify your channel membership during registration. Until then, registration completes as “unverified” and you still receive the Bot's daily activities.</p>
+          <h3>Join the official channel</h3>
+          <p>Official news and Ghana activities are published in @Bee77777Ghana, and the Bot verifies your channel membership during registration.</p>
         </div>
       </div>
       <div class="step">
@@ -292,90 +381,10 @@
     </div>
   </section>
 
-  <!-- TEAM -->
-  <section aria-labelledby="teamTitle">
-    <div class="sec-head">
-      <h2 id="teamTitle">For the team</h2>
-      <span>Setup &amp; attribution</span>
-    </div>
-
-    <div class="panel">
-      <h3>1 · Create the MiniApp in BotFather</h3>
-      <p>This page is <b>Ghana-only</b> (one page per country): it is independent of the main site and needs no changes to bee77777.com. Just register it as a Web App of the Ghana Bot and paste its public address. Proposed hosting: GitHub Pages, repository <b>bee77777-ghana-miniapp</b> → <span class="mono-inline">https://ethansen0527.github.io/bee77777-ghana-miniapp/</span> (pending creation).</p>
-      <ol>
-        <li>Open <b>@BotFather</b> in Telegram and send <b><span class="mono-inline">/newapp</span></b>.</li>
-        <li>Choose the Bot: <b>@Bee77777GhanaBot</b> (proposed name, to confirm when creating it).</li>
-        <li>Write the title and description BotFather asks for (in English, for Ghana).</li>
-        <li>When it asks for the <b>Web App URL</b>, paste the public address of this page once published.</li>
-        <li>As the <b>short name</b> use: <b><span class="mono-inline">play</span></b>.</li>
-        <li>Confirm. The MiniApp becomes accessible as <b>t.me/Bee77777GhanaBot/play</b> and accepts attribution with <b><span class="mono-inline">?startapp=ghana_ads</span></b>.</li>
-      </ol>
-      <div class="copy-row">
-        <div class="copy-box" id="copyShortName">play</div>
-        <button class="copy-btn" type="button" data-copy-target="copyShortName">Copy</button>
-      </div>
-      <div class="copy-row">
-        <div class="copy-box" id="copyAdLink">https://t.me/Bee77777GhanaBot/play?startapp=ghana_ads</div>
-        <button class="copy-btn" type="button" data-copy-target="copyAdLink">Copy link</button>
-      </div>
-      <p style="margin-top:10px">The link must always carry <span class="mono-inline">/play</span>: without the short name it opens the previous main app, not this MiniApp. Variants per channel: change only the code — <span class="mono-inline">https://t.me/Bee77777GhanaBot/play?startapp=ghana_ads_tg</span> for Telegram ads, <span class="mono-inline">https://t.me/Bee77777GhanaBot/play?startapp=ghana_ads_fb</span> for Facebook. Code rules: letters, numbers, <span class="mono-inline">_</span> and <span class="mono-inline">-</span>, max 512 characters in <span class="mono-inline">startapp</span>.</p>
-    </div>
-
-    <div class="panel">
-      <h3>2 · How attribution is read on this page</h3>
-      <p>When it opens, the page reads the code in this order: <b>Telegram.WebApp.initDataUnsafe.start_param</b> → <b>tgWebAppStartParam</b> parameter in the URL (query and hash, including inside <b>tgWebAppData</b>). The code is validated (letters, numbers, <span class="mono-inline">_</span>, <span class="mono-inline">-</span> only; max 512) and, if invalid or missing, it shows “no code”. The “Follow the Bot” button reuses that same code in <span class="mono-inline">?start=&lt;code&gt;</span> when it is 64 characters or less; if the code is longer, the button uses the short code <span class="mono-inline">bot</span>, because <span class="mono-inline">?start=</span> accepts at most 64 characters.</p>
-      <p><b>Data separated by country:</b> this page stores nothing. Ghana's data lives in the Ghana Bot (its own user database) and in the Ghana shared sheet; it is not mixed with Peru, West Africa or Chile, which each have their own Bot, their own sheet and their own page.</p>
-    </div>
-
-    <div class="panel">
-      <h3>3 · Events the backend must record</h3>
-      <table>
-        <thead>
-          <tr><th>Event</th><th>When</th><th>Fields</th></tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><code>miniapp_open</code></td>
-            <td>Every MiniApp open</td>
-            <td>tg_user_id, tg_username, start_param, open_time</td>
-          </tr>
-          <tr>
-            <td><code>register</code></td>
-            <td>Registration completed on the platform</td>
-            <td>The above + game_user_id, register_time</td>
-          </tr>
-          <tr>
-            <td><code>first_deposit</code></td>
-            <td>User's first deposit</td>
-            <td>The above + amount, currency (GHS), deposit_time</td>
-          </tr>
-        </tbody>
-      </table>
-      <p style="margin-top:10px">Telegram identity (<span class="mono-inline">initData</span>) must be validated on the backend with the HMAC-SHA-256 hash before trusting the user. Never put the Bot token in this page's code.</p>
-    </div>
-
-    <div class="panel">
-      <h3>4 · Status of this MiniApp</h3>
-      <ul class="checklist">
-        <li class="done">Ghana-only Web App page, not depending on changes to bee77777.com</li>
-        <li class="done">Reads start_param / tgWebAppStartParam and shows it to the visitor</li>
-        <li class="done">“Follow the Bot” button with the same source code</li>
-        <li class="done">Play button (bee77777.com); no channel button — Ghana has no channel yet</li>
-        <li class="done">Games area is a placeholder only: no game named, no image, nothing AI-generated</li>
-        <li>Create the Bot @Bee77777GhanaBot in BotFather and hand over the token through the secure channel (Ethan)</li>
-        <li>Create the repository bee77777-ghana-miniapp and publish the page on GitHub Pages (Ethan)</li>
-        <li>Create the Ghana TG channel and WhatsApp channel (Ethan); make the Bot a channel admin so membership can be verified</li>
-        <li>Confirm the top 3 games in Ghana, their in-game details, and take verified screenshots (KOKO)</li>
-        <li>Confirm bonus codes, GHS deposit tiers and the customer-service entry (KOKO)</li>
-        <li>Record the events miniapp_open / register / first_deposit on the backend (site team)</li>
-      </ul>
-    </div>
-  </section>
-
   <footer>
     <div class="age">18+</div>
     <p><strong>For adults 18+ only.</strong></p>
-    <p>Play responsibly. Bee77777 Ghana · Official bot @Bee77777GhanaBot (proposed) · Daily activities at 20:00 (Accra time).</p>
+    <p>Play responsibly. Bee77777 Ghana · Official bot @Bee77777GhanaBot · Channel @Bee77777Ghana · Daily activities at 20:00 (Accra time).</p>
   </footer>
 </div>
 
@@ -499,9 +508,26 @@
   document.getElementById('followBotBtn').addEventListener('click', function(){
     openTelegram('https://t.me/Bee77777GhanaBot?start=' + encodeURIComponent(botCode));
   });
-  /* No channel button: Ghana has no Telegram channel yet. */
+  document.getElementById('channelBtn').addEventListener('click', function(){
+    openTelegram('https://t.me/Bee77777Ghana');
+  });
 
   /* ---------- Copy buttons ---------- */
+
+  /* ---------- New-user journey links (static page: taps go to the bot) ---------- */
+  var _tgLinks = document.querySelectorAll('[data-tg]');
+  for (var _i = 0; _i < _tgLinks.length; _i++) {
+    (function(el){
+      el.addEventListener('click', function(ev){ ev.preventDefault(); openTelegram(el.getAttribute('href')); });
+    })(_tgLinks[_i]);
+  }
+  var _extLinks = document.querySelectorAll('[data-ext]');
+  for (var _j = 0; _j < _extLinks.length; _j++) {
+    (function(el){
+      el.addEventListener('click', function(ev){ ev.preventDefault(); openExternal(el.getAttribute('href')); });
+    })(_extLinks[_j]);
+  }
+
   var toast = document.getElementById('toast');
   var toastTimer = null;
   function showToast(msg){
